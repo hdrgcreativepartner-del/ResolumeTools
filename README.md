@@ -23,3 +23,7 @@ Perhatian: codec FLAC bersifat lossless untuk PCM yang sudah didekode, tetapi me
 ## HDRG Music Visualizer
 
 Independent Windows music player and visual studio in [`Music-Visualizer/`](Music-Visualizer/). MSI-only installer, lyrics, playlist library and Auto DJ crossfade. See its README for exact scope and build instructions.
+
+## HDRG Vector Studio
+
+[`vector-studio/`](vector-studio/) — independent vector editor subproject, v0.1 early preview. Dark workspace with tool options, properties and layers. Open `vector-studio/index.html` locally or through the portal. Current CDR import is **not implemented**; see the subproject README for the required compatibility milestone.
